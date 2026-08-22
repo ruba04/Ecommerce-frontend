@@ -1,0 +1,66 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        ivory: {
+          50: '#FFFEF9',
+          100: '#FFFEF0',
+          200: '#FFF9E0',
+          300: '#FFF2C2',
+          400: '#FFE894',
+          500: '#FFDD66',
+          600: '#FFD044',
+          700: '#FFC02F',
+          800: '#FFA825',
+          900: '#FF8B16',
+        },
+        taupe: {
+          50: '#F9F7F5',
+          100: '#F2EDE7',
+          200: '#E5DBCF',
+          300: '#D4C4B0',
+          400: '#BEA890',
+          500: '#A88E70',
+          600: '#927758',
+          700: '#7B6247',
+          800: '#65503C',
+          900: '#544336',
+        },
+        charcoal: {
+          50: '#F5F5F5',
+          100: '#E8E8E8',
+          200: '#D1D1D1',
+          300: '#B0B0B0',
+          400: '#8A8A8A',
+          500: '#6B6B6B',
+          600: '#555555',
+          700: '#444444',
+          800: '#383838',
+          900: '#2D2D2D',
+        },
+        gold: {
+          50: '#FFFBF0',
+          100: '#FFF5D6',
+          200: '#FFE9AD',
+          300: '#FFD983',
+          400: '#FFC959',
+          500: '#FFB92F',
+          600: '#FFA815',
+          700: '#E69500',
+          800: '#CC8400',
+          900: '#A36A00',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        serif: ['Playfair Display', 'Georgia', 'serif'],
+      },
+    },
+  },
+  plugins: [],
+}
